@@ -1,5 +1,39 @@
 {
   "seen": [
+    "AGS Cinemas OMR: Navlur|English|Ms-Infinity Vsn 3D|10:05 PM",
+    "AGS Cinemas OMR: Navlur|English|Ms-Infinity Vsn 3D|12:20 PM",
+    "AGS Cinemas OMR: Navlur|English|Ms-Infinity Vsn 3D|3:35 PM",
+    "AGS Cinemas OMR: Navlur|English|Ms-Infinity Vsn 3D|6:50 PM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|10:20 PM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|3:50 PM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|6:05 AM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|6:20 AM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|7:05 PM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|9:10 AM",
+    "AGS Cinemas OMR: Navlur|Tamil|Ms-Infinity Vsn 3D|9:25 AM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:10 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|3:15 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|6:20 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|9:30 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|10:05 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|10:30 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|1:10 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|4:15 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:15 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:45 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|7:00 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|7:20 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:05 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:20 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:35 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:50 AM",
+    "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|10:40 PM",
+    "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|12:40 PM",
+    "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|4:00 PM",
+    "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|7:20 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|11:15 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|1:30 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|4:45 PM",
@@ -86,6 +120,9 @@
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|9:45 AM"
   ],
   "known_theatres": [
+    "AGS Cinemas OMR: Navlur",
+    "AGS Cinemas: Maduravoyal",
+    "AGS Cinemas: Villivakkam",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
@@ -98,5 +135,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796050898
+  "last_heartbeat": 1796052677
 }
