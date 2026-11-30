@@ -252,6 +252,17 @@ def main():
             save_state(state)
         return
 
+    # Build the set of keys for currently live (available) shows
+    live_keys = set()
+    for item in shows:
+        key = f"{item['theatre']}|{item['lang']}|{item['format']}|{item['time']}"
+        live_keys.add(key)
+
+    # Remove shows from seen that are no longer live (booked out / full)
+    removed = seen - live_keys
+    if removed:
+        seen -= removed
+
     new_items = []
     brand_new_theatres = set()
 
@@ -264,6 +275,8 @@ def main():
                 brand_new_theatres.add(item["theatre"])
 
     state_changed = False
+    if removed:
+        state_changed = True  # persist the pruned seen set
     if new_items:
         if is_first_run:
             header = f"📋 INITIAL DEC 17 SNAPSHOT ({len({x['theatre'] for x in new_items})} THEATRES LIVE)"
