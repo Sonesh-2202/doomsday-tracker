@@ -34,6 +34,8 @@
     "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|12:40 PM",
     "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|4:00 PM",
     "AGS Cinemas: Villivakkam|English|Ms-Infinity Vsn 3D|7:20 PM",
+    "AGS Cinemas: Villivakkam|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
+    "AGS Cinemas: Villivakkam|Tamil|Ms-Infinity Vsn 3D|9:20 AM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|11:15 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|1:30 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|4:45 PM",
@@ -135,5 +137,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796052677
+  "last_heartbeat": 1796053560
 }
