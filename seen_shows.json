@@ -42,6 +42,12 @@
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|1:30 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|4:45 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|Ms - Infinity Vision|8:00 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|3D|9:25 AM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|3D|12:50 PM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|3D|6:01 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|11:20 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|1:05 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|4:30 PM",
@@ -128,6 +134,7 @@
     "AGS Cinemas: Maduravoyal",
     "AGS Cinemas: Villivakkam",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam",
+    "Devi Cineplex: Anna Salai, Chennai",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
     "PVR: Aerohub, Chennai",
@@ -139,5 +146,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796063498
+  "last_heartbeat": 1796064350
 }
