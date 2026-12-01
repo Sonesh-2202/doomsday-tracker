@@ -81,6 +81,23 @@ def save_state(state):
         )
 
 
+def _chunk_text(text, limit=3900):
+    chunks = []
+    current = ""
+    for line in text.splitlines(keepends=True):
+        if len(current) + len(line) > limit:
+            if current:
+                chunks.append(current.rstrip("\n"))
+                current = ""
+            while len(line) > limit:
+                chunks.append(line[:limit])
+                line = line[limit:]
+        current += line
+    if current:
+        chunks.append(current.rstrip("\n"))
+    return chunks
+
+
 def send_discord(text, urgent=False, banner=None):
     links = (
         f"\n━━━━━━━━━━━━━━━━━━━━━━\n"
@@ -89,8 +106,11 @@ def send_discord(text, urgent=False, banner=None):
         f"**[District]({LINKS['district']})** • "
         f"**[PVR/INOX]({LINKS['pvr']})**"
     )
-    full_text = text + links
-    chunks = [full_text[i : i + 3900] for i in range(0, len(full_text), 3900)]
+    chunks = _chunk_text(text)
+    if chunks and len(chunks[-1]) + len(links) <= 4000:
+        chunks[-1] += links
+    else:
+        chunks.append(links.lstrip("\n"))
     for idx, chunk in enumerate(chunks):
         payload = {
             "username": "🚨 DOOMSDAY TICKET SNIPER",
