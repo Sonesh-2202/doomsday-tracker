@@ -52,6 +52,8 @@
     "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|9:25 AM",
     "Devi Cineplex: Anna Salai, Chennai|Tamil|3D|12:50 PM",
     "Devi Cineplex: Anna Salai, Chennai|Tamil|3D|6:01 AM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|6:01 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|11:20 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|1:05 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|4:30 PM",
@@ -150,5 +152,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796095869
+  "last_heartbeat": 1796096756
 }
