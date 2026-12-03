@@ -9,24 +9,24 @@
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
+    "PVR: Aerohub, Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|4:30 PM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
-    "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|1:15 PM"
+    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
     "Devi Cineplex: Anna Salai, Chennai",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
+    "PVR: Aerohub, Chennai",
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Palazzo, The Nexus Vijaya Mall",
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796283067
+  "last_heartbeat": 1796284887
 }
