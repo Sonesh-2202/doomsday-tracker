@@ -81,7 +81,7 @@ def save_state(state):
         )
 
 
-def _chunk_text(text, limit=3900):
+def _chunk_text(text, limit=4000):
     chunks = []
     current = ""
     for line in text.splitlines(keepends=True):
@@ -107,7 +107,7 @@ def send_discord(text, urgent=False, banner=None):
         f"**[PVR/INOX]({LINKS['pvr']})**"
     )
     chunks = _chunk_text(text)
-    if chunks and len(chunks[-1]) + len(links) <= 4000:
+    if chunks and len(chunks[-1]) + len(links) <= 4096:
         chunks[-1] += links
     else:
         chunks.append(links.lstrip("\n"))
@@ -126,6 +126,8 @@ def scrape_ticketradar():
         return [], f"TicketRadar HTTP {resp.status_code}"
 
     soup = BeautifulSoup(resp.text, "html.parser")
+    for sold_tag in soup.select("a.sold"):
+        sold_tag.decompose()
     text = soup.get_text("\n")
 
     if "Advance booking open" in text:
