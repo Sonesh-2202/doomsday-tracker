@@ -4,7 +4,6 @@
     "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:40 PM",
     "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|3:45 PM",
     "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|6:50 PM",
-    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:05 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
@@ -20,8 +19,8 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|5:05 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|11:20 PM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|7:55 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
@@ -35,5 +34,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796301073
+  "last_heartbeat": 1796301954
 }
