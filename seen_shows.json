@@ -1,6 +1,5 @@
 {
   "seen": [
-    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|6:50 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
@@ -16,6 +15,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
@@ -26,8 +26,9 @@
     "PVR: Aerohub, Chennai",
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Palazzo, The Nexus Vijaya Mall",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai",
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796310954
+  "last_heartbeat": 1796313691
 }
