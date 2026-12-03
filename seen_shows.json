@@ -1,8 +1,15 @@
 {
   "seen": [
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|10:00 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:40 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|3:45 PM",
+    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|6:50 PM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
+    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|9:05 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|6:01 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
@@ -19,6 +26,7 @@
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
+    "AGS Cinemas: Maduravoyal",
     "Devi Cineplex: Anna Salai, Chennai",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
@@ -28,5 +36,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796295695
+  "last_heartbeat": 1796297480
 }
