@@ -49,7 +49,6 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|11:55 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|6:25 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
-    "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|8:05 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|8:15 PM"
   ],
   "known_theatres": [
@@ -68,5 +67,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796401871
+  "last_heartbeat": 1796403689
 }
