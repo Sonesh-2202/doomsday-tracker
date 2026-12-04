@@ -39,6 +39,9 @@
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
+    "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
+    "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
+    "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
     "PVR: Aerohub, Chennai|English|Ms-Infinity Vsn 3D|1:00 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
@@ -61,6 +64,7 @@
     "Devi Cineplex: Anna Salai, Chennai",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
+    "MovieMax: PR Mall, Wall Tax Road, Chennai",
     "PVR: Aerohub, Chennai",
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Palazzo, The Nexus Vijaya Mall",
@@ -68,5 +72,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796404549
+  "last_heartbeat": 1796405012
 }
