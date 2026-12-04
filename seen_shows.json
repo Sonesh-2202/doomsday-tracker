@@ -1,5 +1,9 @@
 {
   "seen": [
+    "AGS Cinemas: Villivakkam|English|3D|11:10 PM",
+    "AGS Cinemas: Villivakkam|English|3D|1:15 PM",
+    "AGS Cinemas: Villivakkam|English|3D|4:35 PM",
+    "AGS Cinemas: Villivakkam|English|3D|7:55 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|10:00 AM",
     "AGS Cinemas: Villivakkam|Tamil|3D|11:00 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|1:00 PM",
@@ -10,7 +14,6 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|3D|10:15 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|3D|12:30 PM",
-    "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|3D|7:00 PM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|Tamil|3D|6:05 AM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|Tamil|3D|9:20 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
@@ -44,5 +47,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796395551
+  "last_heartbeat": 1796396490
 }
