@@ -40,6 +40,7 @@
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
+    "PVR: Aerohub, Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
@@ -49,6 +50,7 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|11:55 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|1:10 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
+    "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|8:15 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|9:45 AM"
   ],
   "known_theatres": [
@@ -68,5 +70,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796412668
+  "last_heartbeat": 1796413550
 }
