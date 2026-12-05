@@ -349,16 +349,24 @@ def main():
     is_first_run = len(seen) == 0
     heartbeat_due = (now - state["last_heartbeat"]) >= HEARTBEAT_INTERVAL
 
-    shows, err = scrape_ticketradar()
+    tr_shows, tr_err = scrape_ticketradar()
     jd_shows, _ = scrape_justdial()
-    district_shows, _ = scrape_district()
-    pvr_shows, _ = scrape_pvr()
+    district_shows, dist_err = scrape_district()
+    pvr_shows, pvr_err = scrape_pvr()
 
-    existing_theatres = {s["theatre"].split(":")[0].strip().lower() for s in shows}
-    for extra in jd_shows + district_shows + pvr_shows:
-        prefix = extra["theatre"].split("(")[0].strip().lower()
-        if not any(prefix[:8] in ex for ex in existing_theatres):
-            shows.append(extra)
+    official_shows = district_shows + pvr_shows
+    if official_shows:
+        # Use verified official live shows alone when available
+        shows = official_shows
+        err = None
+    else:
+        shows = tr_shows
+        err = tr_err or dist_err or pvr_err
+        existing_theatres = {s["theatre"].split(":")[0].strip().lower() for s in shows}
+        for extra in jd_shows:
+            prefix = extra["theatre"].split("(")[0].strip().lower()
+            if not any(prefix[:8] in ex for ex in existing_theatres):
+                shows.append(extra)
 
     if err and not shows:
         if heartbeat_due or is_first_run:
