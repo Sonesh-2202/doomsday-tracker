@@ -11,11 +11,12 @@ HEARTBEAT_INTERVAL = 30 * 60  # Send a heartbeat every ~30 mins (2 cron cycles a
 
 MIRROR_URL = "https://ticketradar.in/f/avengers-doomsday/chennai"
 JUSTDIAL_URL = "https://www.justdial.com/Chennai/Avengers-Doomsday-3d-English-Movie/mct-16315131"
+DISTRICT_URL = "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai-MV176735?frmtid=chjP5dFQh1"
 
 LINKS = {
     "bms_main": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526312/20261217",
     "bms_3d": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526306/20261217",
-    "district": "https://www.district.in/movies/avengers-doomsday-movie-tickets-in-chennai",
+    "district": DISTRICT_URL,
     "pvr": "https://www.pvrinox.com/moviesessions/chennai/avengers-doomsday/35312",
 }
 
@@ -207,6 +208,62 @@ def scrape_justdial():
         return [], None
 
 
+def scrape_district():
+    try:
+        resp = requests.get(DISTRICT_URL, headers=HEADERS, timeout=25)
+        if resp.status_code != 200:
+            return [], f"District HTTP {resp.status_code}"
+
+        match = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text)
+        if not match:
+            return [], "District __NEXT_DATA__ not found"
+
+        data = json.loads(match.group(1))
+        movie_sessions = (
+            data.get("props", {})
+            .get("pageProps", {})
+            .get("initialState", {})
+            .get("movies", {})
+            .get("movieSessions", {})
+        )
+
+        found = []
+        seen_local = set()
+        for session_group in movie_sessions.values():
+            if not isinstance(session_group, dict):
+                continue
+            for cinema in session_group.get("arrangedSessions", []):
+                theatre = (cinema.get("entityName") or "").split(",")[0].strip()[:80]
+                if not theatre:
+                    continue
+                for s in cinema.get("sessions", []):
+                    if s.get("showDate") != "2026-12-17":
+                        continue
+                    if s.get("disableClick") or (s.get("avail") or 0) <= 0:
+                        continue
+                    lang = s.get("lang") or ""
+                    if lang not in ("English", "Tamil"):
+                        continue
+                    fmt = s.get("scrnFmt") or "3D"
+                    t = (s.get("showTimeText") or "").upper().lstrip("0")
+                    if not t:
+                        continue
+                    uid = (theatre, lang, fmt, t)
+                    if uid in seen_local:
+                        continue
+                    seen_local.add(uid)
+                    found.append({
+                        "theatre": theatre,
+                        "lang": lang,
+                        "format": f"{fmt} (District)",
+                        "time": t,
+                        "slot": get_time_slot(t),
+                    })
+        return found, None
+    except Exception as e:
+        return [], f"District error: {e}"
+
+
 def group_by_theatre(items, known_theatres=None, highlight_new=False):
     grouped = {}
     for x in items:
@@ -260,12 +317,13 @@ def main():
 
     shows, err = scrape_ticketradar()
     jd_shows, _ = scrape_justdial()
+    district_shows, _ = scrape_district()
 
     existing_theatres = {s["theatre"].split(":")[0].strip().lower() for s in shows}
-    for j in jd_shows:
-        prefix = j["theatre"].split("(")[0].strip().lower()
+    for extra in jd_shows + district_shows:
+        prefix = extra["theatre"].split("(")[0].strip().lower()
         if not any(prefix[:8] in ex for ex in existing_theatres):
-            shows.append(j)
+            shows.append(extra)
 
     if err and not shows:
         if heartbeat_due or is_first_run:
