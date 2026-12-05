@@ -49,7 +49,10 @@
     "INOX National: Arcot Road|Tamil|3D|7:55 PM",
     "INOX National: Arcot Road|Tamil|3D|9:25 AM",
     "INOX National: Arcot Road|Tamil|3D|9:40 AM",
-    "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|4:30 PM",
+    "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|11:20 PM",
+    "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|1:05 PM",
+    "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|4:30 PM",
+    "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|7:55 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
@@ -139,6 +142,7 @@
     "HDFC Millennia PVR Escape-Express Avenue Mall",
     "INOX National: Arcot Road",
     "INOX Phoenix Market City (formerly Jazz Cinemas)",
+    "INOX: Chennai Citi Centre, Dr. RK Salai",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
     "MovieMax: PR Mall, Wall Tax Road, Chennai",
@@ -160,5 +164,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796499951
+  "last_heartbeat": 1796501746
 }
