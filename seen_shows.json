@@ -33,6 +33,9 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
+    "INOX National: Arcot Road|English|3D|11:30 PM",
+    "INOX National: Arcot Road|English|3D|4:40 PM",
+    "INOX National: Arcot Road|English|3D|8:05 PM",
     "INOX National: Arcot Road|Tamil|3D|11:10 PM",
     "INOX National: Arcot Road|Tamil|3D|11:25 PM",
     "INOX National: Arcot Road|Tamil|3D|12:50 PM",
@@ -69,6 +72,11 @@
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:40 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|1:35 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|1:15 PM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|6:25 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|9:50 AM",
+    "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
+    "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
+    "PVR: Perambur, Spectrum Mall|English|3D|8:15 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|11:30 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|1:00 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|4:30 PM",
@@ -120,5 +128,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796490548
+  "last_heartbeat": 1796491868
 }
