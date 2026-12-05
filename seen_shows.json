@@ -86,6 +86,7 @@
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|8:10 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:40 AM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:55 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|10:10 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
@@ -108,6 +109,7 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|11:15 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
+    "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|9:45 AM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -148,5 +150,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796495461
+  "last_heartbeat": 1796496345
 }
