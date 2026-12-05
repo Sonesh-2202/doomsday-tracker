@@ -47,6 +47,7 @@
     "INOX National: Arcot Road|Tamil|3D|9:25 AM",
     "INOX National: Arcot Road|Tamil|3D|9:40 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
+    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
@@ -60,6 +61,12 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|4:30 PM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|6:15 AM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|7:55 PM",
+    "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:40 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|1:35 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|11:30 PM",
@@ -70,6 +77,7 @@
     "PVR: Perambur, Spectrum Mall|Tamil|3D|8:00 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|9:30 AM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|9:45 AM",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|11:15 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
@@ -101,6 +109,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Escape-Express Avenue Mall",
     "PVR: Grand Mall, Velachery",
+    "PVR: Heritage RSL ECR, Chennai",
     "PVR: Palazzo, The Nexus Vijaya Mall",
     "PVR: Perambur, Spectrum Mall",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai",
@@ -110,5 +119,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796486478
+  "last_heartbeat": 1796487345
 }
