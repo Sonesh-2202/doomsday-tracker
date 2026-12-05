@@ -126,6 +126,14 @@
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|8:15 PM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|11:30 PM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|1:00 PM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|4:30 PM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|6:00 AM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|6:15 AM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|8:00 PM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|9:30 AM",
+    "PVR: Perambur, Spectrum Mall|Tamil|3D|9:45 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|English|3D|11:30 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|English|3D|8:05 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|1:05 PM",
@@ -184,5 +192,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796508948
+  "last_heartbeat": 1796509865
 }
