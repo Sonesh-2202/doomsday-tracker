@@ -60,6 +60,8 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|1:35 PM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|11:30 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|1:00 PM",
     "PVR: Perambur, Spectrum Mall|Tamil|3D|4:30 PM",
@@ -108,5 +110,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796484665
+  "last_heartbeat": 1796486478
 }
