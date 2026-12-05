@@ -264,6 +264,40 @@ def scrape_district():
         return [], f"District error: {e}"
 
 
+def scrape_pvr():
+    try:
+        resp = requests.get(LINKS["pvr"], headers=HEADERS, timeout=25)
+        if resp.status_code != 200:
+            return [], f"PVR HTTP {resp.status_code}"
+
+        body = resp.text.replace('\\"', '"')
+        found = []
+        seen_local = set()
+
+        for chunk in body.split('"theatreName":"')[1:]:
+            theatre = chunk.split('"', 1)[0].split(",")[0].strip()[:80]
+            if not theatre:
+                continue
+            for m in re.finditer(
+                r'"isAvailable":true,"date":"2026-12-17","time":"([^"]+)"', chunk
+            ):
+                t = m.group(1).upper().lstrip("0")
+                uid = (theatre, "English", "PVR/INOX", t)
+                if uid in seen_local:
+                    continue
+                seen_local.add(uid)
+                found.append({
+                    "theatre": theatre,
+                    "lang": "English",
+                    "format": "3D (PVR/INOX)",
+                    "time": t,
+                    "slot": get_time_slot(t),
+                })
+        return found, None
+    except Exception as e:
+        return [], f"PVR error: {e}"
+
+
 def group_by_theatre(items, known_theatres=None, highlight_new=False):
     grouped = {}
     for x in items:
@@ -318,9 +352,10 @@ def main():
     shows, err = scrape_ticketradar()
     jd_shows, _ = scrape_justdial()
     district_shows, _ = scrape_district()
+    pvr_shows, _ = scrape_pvr()
 
     existing_theatres = {s["theatre"].split(":")[0].strip().lower() for s in shows}
-    for extra in jd_shows + district_shows:
+    for extra in jd_shows + district_shows + pvr_shows:
         prefix = extra["theatre"].split("(")[0].strip().lower()
         if not any(prefix[:8] in ex for ex in existing_theatres):
             shows.append(extra)
