@@ -59,6 +59,10 @@
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
+    "PVR: Ampa Mall, Nelson Manickam Road|English|3D|11:20 PM",
+    "PVR: Ampa Mall, Nelson Manickam Road|English|3D|1:05 PM",
+    "PVR: Ampa Mall, Nelson Manickam Road|English|3D|4:30 PM",
+    "PVR: Ampa Mall, Nelson Manickam Road|English|3D|7:55 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
@@ -81,6 +85,7 @@
     "PVR: Grand Mall, Velachery|English|3D|8:00 PM",
     "PVR: Grand Mall, Velachery|Tamil|3D|6:20 AM",
     "PVR: Grand Mall, Velachery|Tamil|3D|9:45 AM",
+    "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|1:00 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:35 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
@@ -156,5 +161,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796499071
+  "last_heartbeat": 1796499951
 }
