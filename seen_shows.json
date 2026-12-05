@@ -27,6 +27,7 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|4:20 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|7:40 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
+    "Cinepolis: BSR Mall, OMR, Thoraipakkam|Tamil|3D|6:05 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|11:35 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|1:20 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|8:10 PM",
@@ -62,6 +63,7 @@
     "AGS Cinemas: Maduravoyal",
     "AGS Cinemas: T. Nagar",
     "AGS Cinemas: Villivakkam",
+    "Cinepolis: BSR Mall, OMR, Thoraipakkam",
     "Devi Cineplex: Anna Salai, Chennai",
     "EGA Cinemas (PURE 4K RGB LASER | Dolby Audio | Couple Sofa)",
     "HDFC Millennia PVR Escape-Express Avenue Mall",
@@ -80,5 +82,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796456744
+  "last_heartbeat": 1796457687
 }
