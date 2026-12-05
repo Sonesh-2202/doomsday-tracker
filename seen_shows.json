@@ -17,14 +17,15 @@
     "AGS Cinemas|Tamil|3D (District)|9:35 AM",
     "AGS Cinemas|Tamil|3D (District)|9:40 AM",
     "AGS Cinemas|Tamil|3D (District)|9:55 PM",
-    "EGA Cinemas (PURE 4K RGB LASER | Dolby Audio | Couple Sofa)|Tamil|MS INFINITY VISION 3D (District)|6:00 AM",
-    "HDFC Millennia PVR Escape-Express Avenue Mall|Tamil|MS INFINITY VISION 3D (District)|9:35 AM",
+    "HDFC Millennia PVR Escape-Express Avenue Mall|Tamil|MS INFINITY VISION 3D (District)|6:10 AM",
+    "INOX Phoenix Market City (formerly Jazz Cinemas)|Tamil|MS INFINITY VISION 3D (District)|4:45 PM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|11:35 PM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|1:20 PM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|4:45 PM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|6:30 AM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|8:10 PM",
     "PVR Ampa Skywalk Mall|Tamil|MS INFINITY VISION 3D (District)|9:55 AM",
+    "PVR Palazzo|Tamil|MS INFINITY VISION 3D (District)|9:50 AM",
     "Woodlands Complex|Tamil|2D (District)|10:15 PM",
     "Woodlands Complex|Tamil|2D (District)|12:30 PM",
     "Woodlands Complex|Tamil|2D (District)|3:30 PM",
@@ -46,10 +47,12 @@
     "Devi Cineplex: Anna Salai, Chennai",
     "EGA Cinemas (PURE 4K RGB LASER | Dolby Audio | Couple Sofa)",
     "HDFC Millennia PVR Escape-Express Avenue Mall",
+    "INOX Phoenix Market City (formerly Jazz Cinemas)",
     "INOX: LUXE Phoenix Market City, Velachery",
     "INOX: The Marina Mall, OMR",
     "MovieMax: PR Mall, Wall Tax Road, Chennai",
     "PVR Ampa Skywalk Mall",
+    "PVR Palazzo",
     "PVR: Aerohub, Chennai",
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Palazzo, The Nexus Vijaya Mall",
@@ -57,5 +60,5 @@
     "PVR: Sathyam, Royapettah",
     "Woodlands Complex"
   ],
-  "last_heartbeat": 1796452275
+  "last_heartbeat": 1796453156
 }
