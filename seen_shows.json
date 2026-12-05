@@ -19,7 +19,9 @@
     "AGS Cinemas: T. Nagar|Tamil|3D|9:35 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|9:55 PM",
     "AGS Cinemas: Villivakkam|English|3D|10:00 AM",
+    "AGS Cinemas: Villivakkam|English|3D|11:10 PM",
     "AGS Cinemas: Villivakkam|English|3D|4:35 PM",
+    "AGS Cinemas: Villivakkam|English|3D|7:55 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|10:00 AM",
     "AGS Cinemas: Villivakkam|Tamil|3D|11:00 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|1:00 PM",
@@ -34,10 +36,11 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
+    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
+    "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:45 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
-    "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:55 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
@@ -49,6 +52,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
     "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|11:15 PM",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
@@ -82,5 +86,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796471144
+  "last_heartbeat": 1796472950
 }
