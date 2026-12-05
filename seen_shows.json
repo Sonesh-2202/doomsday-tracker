@@ -2,7 +2,6 @@
   "seen": [
     "AGS Cinemas: T. Nagar|English|3D|12:10 PM",
     "AGS Cinemas: T. Nagar|English|3D|3:20 PM",
-    "AGS Cinemas: T. Nagar|English|3D|6:30 PM",
     "AGS Cinemas: T. Nagar|English|3D|6:45 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|12:25 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|1:00 PM",
@@ -29,6 +28,7 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
+    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
@@ -61,5 +61,5 @@
     "PVR: Sathyam, Royapettah",
     "PVR: VR Chennai, Anna Nagar"
   ],
-  "last_heartbeat": 1796431551
+  "last_heartbeat": 1796433348
 }
