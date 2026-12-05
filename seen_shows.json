@@ -1,11 +1,18 @@
 {
   "seen": [
     "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:40 PM",
-    "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:15 AM",
+    "AGS Cinemas: T. Nagar|English|3D|12:10 PM",
+    "AGS Cinemas: T. Nagar|English|3D|12:25 PM",
+    "AGS Cinemas: T. Nagar|English|3D|3:20 PM",
+    "AGS Cinemas: T. Nagar|English|3D|6:30 PM",
+    "AGS Cinemas: T. Nagar|English|3D|6:45 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|12:25 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|1:00 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|3:35 PM",
+    "AGS Cinemas: T. Nagar|Tamil|3D|6:00 AM",
+    "AGS Cinemas: T. Nagar|Tamil|3D|6:15 AM",
+    "AGS Cinemas: T. Nagar|Tamil|3D|6:30 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|6:45 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|7:40 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|9:05 AM",
@@ -19,7 +26,6 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|11:00 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|1:00 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|4:20 PM",
-    "AGS Cinemas: Villivakkam|Tamil|3D|6:40 AM",
     "AGS Cinemas: Villivakkam|Tamil|3D|7:40 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|11:35 PM",
@@ -43,7 +49,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|1:35 PM",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|7:50 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
@@ -60,7 +66,8 @@
     "PVR: Aerohub, Chennai",
     "PVR: Ampa Mall, Nelson Manickam Road",
     "PVR: Palazzo, The Nexus Vijaya Mall",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai",
     "PVR: Sathyam, Royapettah"
   ],
-  "last_heartbeat": 1796448664
+  "last_heartbeat": 1796449549
 }
