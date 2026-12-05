@@ -9,7 +9,6 @@
     "AGS Cinemas: T. Nagar|Tamil|3D|12:25 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|1:00 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|3:35 PM",
-    "AGS Cinemas: T. Nagar|Tamil|3D|6:00 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|6:15 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|6:30 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|6:45 PM",
@@ -27,6 +26,10 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|4:20 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|7:40 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|11:35 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|1:20 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|8:10 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|9:55 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
@@ -75,5 +78,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796460347
+  "last_heartbeat": 1796461285
 }
