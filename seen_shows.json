@@ -23,6 +23,10 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|6:40 AM",
     "AGS Cinemas: Villivakkam|Tamil|3D|7:40 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|11:35 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|1:20 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|8:10 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|2D|9:55 AM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
@@ -58,5 +62,5 @@
     "PVR: Palazzo, The Nexus Vijaya Mall",
     "PVR: Sathyam, Royapettah"
   ],
-  "last_heartbeat": 1796446892
+  "last_heartbeat": 1796447749
 }
