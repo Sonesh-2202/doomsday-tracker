@@ -1,6 +1,5 @@
 {
   "seen": [
-    "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:10 PM",
     "AGS Cinemas: Maduravoyal|English|Ms-Infinity Vsn 3D|12:40 PM",
     "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "AGS Cinemas: Maduravoyal|Tamil|Ms-Infinity Vsn 3D|6:15 AM",
@@ -44,6 +43,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|English|Ms-Infinity Vsn 3D|1:35 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM"
   ],
   "known_theatres": [
@@ -62,5 +62,5 @@
     "PVR: Palazzo, The Nexus Vijaya Mall",
     "PVR: Sathyam, Royapettah"
   ],
-  "last_heartbeat": 1796447749
+  "last_heartbeat": 1796448664
 }
