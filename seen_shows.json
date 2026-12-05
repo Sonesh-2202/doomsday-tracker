@@ -54,6 +54,7 @@
     "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|11:15 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
+    "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|1:05 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -83,8 +84,9 @@
     "PVR: Palazzo, The Nexus Vijaya Mall",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai",
     "PVR: Sathyam, Royapettah",
+    "PVR: VR Chennai, Anna Nagar",
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796472950
+  "last_heartbeat": 1796473863
 }
