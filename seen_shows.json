@@ -58,6 +58,7 @@
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
+    "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:30 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
     "INOX: The Marina Mall, OMR|Tamil|3D|11:35 PM",
@@ -93,6 +94,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:30 AM",
     "PVR: Grand Galada, Pallavaram|English|3D|11:40 PM",
     "PVR: Grand Galada, Pallavaram|English|3D|1:15 PM",
+    "PVR: Grand Galada, Pallavaram|English|3D|8:10 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|11:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
@@ -118,7 +120,6 @@
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:40 AM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:55 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|English|3D|12:50 PM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|English|3D|4:15 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|English|3D|7:40 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|11:20 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|1:05 PM",
@@ -127,7 +128,6 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|7:55 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:25 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -202,5 +202,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796558482
+  "last_heartbeat": 1796560267
 }
