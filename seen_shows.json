@@ -51,7 +51,6 @@
     "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|11:20 PM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|1:05 PM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|4:30 PM",
-    "INOX: Chennai Citi Centre, Dr. RK Salai|English|3D|7:55 PM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|11:05 PM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|12:50 PM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|4:15 PM",
@@ -93,17 +92,16 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|4:20 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|7:45 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:30 AM",
-    "PVR: Escape-Express Avenue Mall|Tamil|Ms-Infinity Vsn 3D|9:35 AM",
     "PVR: Grand Galada, Pallavaram|English|3D|11:40 PM",
     "PVR: Grand Galada, Pallavaram|English|3D|1:15 PM",
     "PVR: Grand Galada, Pallavaram|English|3D|4:40 PM",
-    "PVR: Grand Galada, Pallavaram|English|3D|8:10 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|11:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|7:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|9:25 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|9:45 AM",
+    "PVR: Grand Mall, Velachery|Tamil|3D|6:20 AM",
     "PVR: Grand Mall, Velachery|Tamil|3D|9:45 AM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|11:05 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|12:50 PM",
@@ -205,5 +203,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796549461
+  "last_heartbeat": 1796550347
 }
