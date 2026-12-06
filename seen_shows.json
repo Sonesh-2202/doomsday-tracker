@@ -62,6 +62,7 @@
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|6:15 AM",
     "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
+    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
@@ -86,6 +87,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|6:05 AM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|7:45 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:30 AM",
+    "PVR: Escape-Express Avenue Mall|Tamil|Ms-Infinity Vsn 3D|9:35 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|11:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
@@ -97,6 +99,7 @@
     "PVR: Grand Mall, Velachery|English|3D|8:00 PM",
     "PVR: Grand Mall, Velachery|Tamil|3D|6:20 AM",
     "PVR: Grand Mall, Velachery|Tamil|3D|9:45 AM",
+    "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|11:15 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:35 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
@@ -197,5 +200,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796529689
+  "last_heartbeat": 1796529973
 }
