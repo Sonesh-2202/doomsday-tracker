@@ -93,6 +93,7 @@
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|9:25 AM",
+    "PVR: Grand Mall, Velachery|Tamil|3D|9:45 AM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|11:05 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|12:50 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|4:15 PM",
@@ -117,6 +118,7 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|6:00 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:25 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|10:10 AM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -190,5 +192,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796597150
+  "last_heartbeat": 1796599870
 }
