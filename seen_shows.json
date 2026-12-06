@@ -75,7 +75,6 @@
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
     "PVR: Aerohub, Chennai|English|3D|11:10 PM",
-    "PVR: Aerohub, Chennai|English|3D|12:55 PM",
     "PVR: Aerohub, Chennai|English|3D|7:45 PM",
     "PVR: Aerohub, Chennai|Tamil|3D|6:05 AM",
     "PVR: Aerohub, Chennai|Tamil|3D|9:30 AM",
@@ -94,6 +93,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|4:20 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|7:45 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:30 AM",
+    "PVR: Escape-Express Avenue Mall|Tamil|Ms-Infinity Vsn 3D|9:35 AM",
     "PVR: Grand Galada, Pallavaram|English|3D|11:40 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|11:25 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
@@ -120,6 +120,7 @@
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:25 AM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:40 AM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|9:55 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|English|3D|7:40 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|11:20 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|1:05 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|4:30 PM",
@@ -142,11 +143,13 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|4:35 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|6:15 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|9:40 AM",
+    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|11:00 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|7:35 PM",
+    "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|11:35 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -202,5 +205,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796568348
+  "last_heartbeat": 1796569286
 }
