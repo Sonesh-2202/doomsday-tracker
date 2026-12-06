@@ -54,6 +54,7 @@
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|9:40 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
+    "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:45 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
@@ -72,7 +73,6 @@
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
-    "PVR: Aerohub, Chennai|English|3D|11:10 PM",
     "PVR: Aerohub, Chennai|Tamil|3D|6:05 AM",
     "PVR: Aerohub, Chennai|Tamil|3D|9:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|English|3D|11:20 PM",
@@ -85,6 +85,7 @@
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|6:30 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|8:10 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
+    "PVR: Escape-Express Avenue Mall|English|Ms-Infinity Vsn 3D|7:50 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|11:10 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|12:55 PM",
     "PVR: Escape-Express Avenue Mall|Tamil|3D|4:20 PM",
@@ -200,5 +201,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796575547
+  "last_heartbeat": 1796576482
 }
