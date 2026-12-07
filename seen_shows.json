@@ -23,7 +23,6 @@
     "AGS Cinemas: Villivakkam|Tamil|3D|7:40 PM",
     "AGS Cinemas: Villivakkam|Tamil|3D|9:40 AM",
     "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|3D|12:30 PM",
-    "Cinepolis: BSR Mall, OMR, Thoraipakkam|English|3D|7:00 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|11:35 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|1:20 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|2D|8:10 PM",
@@ -137,6 +136,7 @@
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|7:35 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|1:05 PM",
+    "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|4:35 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|11:45 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|6:15 AM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
@@ -194,5 +194,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796645752
+  "last_heartbeat": 1796646701
 }
