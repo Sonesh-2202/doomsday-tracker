@@ -9,7 +9,6 @@
     "AGS Cinemas: T. Nagar|Tamil|3D|1:00 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|3:35 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|6:45 PM",
-    "AGS Cinemas: T. Nagar|Tamil|3D|7:40 PM",
     "AGS Cinemas: T. Nagar|Tamil|3D|9:05 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|9:20 AM",
     "AGS Cinemas: T. Nagar|Tamil|3D|9:35 AM",
@@ -120,7 +119,6 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|6:15 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|9:40 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
-    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|11:20 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|1:10 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
@@ -186,5 +184,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796632264
+  "last_heartbeat": 1796634090
 }
