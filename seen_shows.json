@@ -106,7 +106,6 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|11:20 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|4:30 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|10:10 AM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -130,7 +129,6 @@
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|11:00 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
-    "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|6:20 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|4:35 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|11:45 PM",
@@ -189,5 +187,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796677284
+  "last_heartbeat": 1796679956
 }
