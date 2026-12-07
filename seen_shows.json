@@ -52,6 +52,7 @@
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|9:25 AM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|9:40 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
+    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|9:55 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
@@ -114,7 +115,6 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|4:30 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:25 AM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|10:10 AM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -194,5 +194,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796614267
+  "last_heartbeat": 1796615149
 }
