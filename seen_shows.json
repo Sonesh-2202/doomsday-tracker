@@ -57,6 +57,7 @@
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|4:30 PM",
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|6:45 AM",
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|7:45 PM",
+    "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 AM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|English|3D|11:20 PM",
@@ -85,6 +86,8 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:45 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
+    "PVR: Grand Mall, Velachery|English|3D|1:10 PM",
+    "PVR: Grand Mall, Velachery|English|3D|8:00 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|12:50 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|4:15 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|7:40 PM",
@@ -103,7 +106,7 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|11:20 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|4:30 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
-    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|9:50 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|10:10 AM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -129,6 +132,7 @@
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|6:20 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
+    "PVR: VR Chennai, Anna Nagar|English|Ms-Infinity Vsn 3D|4:35 PM",
     "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|11:45 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
@@ -185,5 +189,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796675468
+  "last_heartbeat": 1796677284
 }
