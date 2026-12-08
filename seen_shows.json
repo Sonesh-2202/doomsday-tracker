@@ -26,6 +26,12 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|11:05 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|4:15 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|7:40 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|9:25 AM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
+    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|6:01 AM",
     "INOX National: Arcot Road|Tamil|3D|11:10 PM",
     "INOX National: Arcot Road|Tamil|3D|11:25 PM",
     "INOX National: Arcot Road|Tamil|3D|12:50 PM",
@@ -44,6 +50,7 @@
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:15 PM",
+    "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|8:20 PM",
     "INOX: The Marina Mall, OMR|Tamil|3D|11:35 PM",
     "INOX: The Marina Mall, OMR|Tamil|3D|1:15 PM",
     "INOX: The Marina Mall, OMR|Tamil|3D|4:45 PM",
@@ -57,6 +64,7 @@
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|7:45 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
+    "PVR: Aerohub, Chennai|English|Ms-Infinity Vsn 3D|1:00 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
@@ -117,7 +125,6 @@
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|11:00 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
-    "PVR: VR Chennai, Anna Nagar|Tamil|Ms-Infinity Vsn 3D|8:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -174,5 +181,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796719550
+  "last_heartbeat": 1796720492
 }
