@@ -27,7 +27,6 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
-    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
     "INOX National: Arcot Road|Tamil|3D|11:10 PM",
     "INOX National: Arcot Road|Tamil|3D|11:25 PM",
     "INOX National: Arcot Road|Tamil|3D|12:50 PM",
@@ -43,7 +42,6 @@
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|9:25 AM",
     "INOX: Chennai Citi Centre, Dr. RK Salai|Tamil|3D|9:40 AM",
     "INOX: LUXE Phoenix Market City, Velachery|English|Ms-Infinity Vsn 3D|9:40 AM",
-    "INOX: LUXE Phoenix Market City, Velachery|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|11:40 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|1:25 PM",
     "INOX: The Marina Mall, OMR|English|Ms-Infinity Vsn 3D|4:50 PM",
@@ -87,6 +85,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:45 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
+    "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|1:00 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|12:50 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|4:15 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|7:40 PM",
@@ -125,7 +124,6 @@
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|11:00 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
-    "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|9:40 AM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -182,5 +180,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796710546
+  "last_heartbeat": 1796711471
 }
