@@ -28,6 +28,8 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|4:15 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|11:05 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|4:15 PM",
+    "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|7:40 PM",
     "INOX National: Arcot Road|Tamil|3D|11:10 PM",
     "INOX National: Arcot Road|Tamil|3D|11:25 PM",
     "INOX National: Arcot Road|Tamil|3D|12:50 PM",
@@ -118,11 +120,8 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|4:35 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|6:15 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|9:40 AM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|1:10 PM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|7:55 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
-    "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|4:05 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|10:15 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|12:30 PM",
     "Woodlands Theatre: Chennai|Tamil|3D|3:30 PM",
@@ -180,5 +179,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796856350
+  "last_heartbeat": 1796857288
 }
