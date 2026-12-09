@@ -26,7 +26,6 @@
     "Devi Cineplex: Anna Salai, Chennai|English|3D|7:40 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|11:05 PM",
     "Devi Cineplex: Anna Salai, Chennai|English|Ms-Infinity Vsn 3D|4:15 PM",
-    "Devi Cineplex: Anna Salai, Chennai|Tamil|Ms-Infinity Vsn 3D|12:50 PM",
     "INOX National: Arcot Road|Tamil|3D|11:10 PM",
     "INOX National: Arcot Road|Tamil|3D|11:25 PM",
     "INOX National: Arcot Road|Tamil|3D|12:50 PM",
@@ -82,6 +81,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:45 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
+    "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|6:10 AM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:35 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
@@ -172,5 +172,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796793350
+  "last_heartbeat": 1796794272
 }
