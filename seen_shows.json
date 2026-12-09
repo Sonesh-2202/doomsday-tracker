@@ -59,6 +59,7 @@
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|7:45 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
+    "PVR: Aerohub, Chennai|English|Ms-Infinity Vsn 3D|4:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
@@ -112,9 +113,7 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|4:35 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|6:15 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|9:40 AM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|11:20 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|1:10 PM",
-    "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|4:30 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|7:55 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
@@ -176,5 +175,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796835687
+  "last_heartbeat": 1796836555
 }
