@@ -122,7 +122,10 @@ def send_discord(text, urgent=False, banner=None):
 
 
 def scrape_ticketradar():
-    resp = requests.get(MIRROR_URL, headers=HEADERS, timeout=25)
+    try:
+        resp = requests.get(MIRROR_URL, headers=HEADERS, timeout=25)
+    except requests.RequestException as exc:
+        return [], f"TicketRadar error: {exc}"
     if resp.status_code != 200:
         return [], f"TicketRadar HTTP {resp.status_code}"
 
