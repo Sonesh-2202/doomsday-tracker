@@ -59,8 +59,6 @@
     "Miraj Cinemas: Sekaran Mall, Perrumbakkam|Tamil|3D|7:45 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|10:30 PM",
     "MovieMax: PR Mall, Wall Tax Road, Chennai|English|3D|4:30 PM",
-    "PVR: Aerohub, Chennai|English|3D|11:10 PM",
-    "PVR: Aerohub, Chennai|English|3D|12:55 PM",
     "PVR: Aerohub, Chennai|English|3D|4:20 PM",
     "PVR: Aerohub, Chennai|English|3D|7:45 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
@@ -88,8 +86,6 @@
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|11:45 PM",
-    "PVR: Heritage RSL ECR, Chennai|English|3D|1:30 PM",
-    "PVR: Heritage RSL ECR, Chennai|English|3D|8:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:35 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
@@ -105,6 +101,7 @@
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|11:20 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|4:30 PM",
     "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|3D|9:40 AM",
+    "PVR: Palazzo, The Nexus Vijaya Mall|Tamil|Ms-Infinity Vsn 3D|9:50 AM",
     "PVR: Perambur, Spectrum Mall|English|3D|11:45 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|1:15 PM",
     "PVR: Perambur, Spectrum Mall|English|3D|4:45 PM",
@@ -181,5 +178,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796890558
+  "last_heartbeat": 1796892351
 }
