@@ -83,7 +83,6 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:45 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
-    "PVR: Heritage RSL ECR, Chennai|English|3D|11:45 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:20 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|11:35 PM",
     "PVR: Heritage RSL ECR, Chennai|Tamil|3D|1:05 PM",
@@ -176,5 +175,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796904955
+  "last_heartbeat": 1796907708
 }
