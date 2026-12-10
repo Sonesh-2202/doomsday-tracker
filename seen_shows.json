@@ -63,6 +63,7 @@
     "PVR: Aerohub, Chennai|English|3D|12:55 PM",
     "PVR: Aerohub, Chennai|English|3D|4:20 PM",
     "PVR: Aerohub, Chennai|English|3D|7:45 PM",
+    "PVR: Aerohub, Chennai|Tamil|Ms-Infinity Vsn 3D|9:25 AM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|11:35 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|1:20 PM",
     "PVR: Ampa Mall, Nelson Manickam Road|Tamil|Ms-Infinity Vsn 3D|4:45 PM",
@@ -87,6 +88,7 @@
     "PVR: Escape-Express Avenue Mall|Tamil|3D|9:45 AM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|12:55 PM",
     "PVR: Grand Galada, Pallavaram|Tamil|3D|4:25 PM",
+    "PVR: Grand Mall, Velachery|Tamil|Ms-Infinity Vsn 3D|1:00 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|11:45 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|1:30 PM",
     "PVR: Heritage RSL ECR, Chennai|English|3D|8:20 PM",
@@ -121,7 +123,6 @@
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|4:35 PM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|6:15 AM",
     "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|3D|9:40 AM",
-    "PVR: SKLS Galaxy Mall, Red Hills Chennai|Tamil|Ms-Infinity Vsn 3D|6:00 AM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|1:10 PM",
     "PVR: Sathyam, Royapettah|English|Ms-Infinity Vsn 3D|9:50 AM",
     "PVR: Sathyam, Royapettah|Tamil|Ms-Infinity Vsn 3D|12:35 PM",
@@ -182,5 +183,5 @@
     "Woodlands Complex",
     "Woodlands Theatre: Chennai"
   ],
-  "last_heartbeat": 1796884266
+  "last_heartbeat": 1796886088
 }
