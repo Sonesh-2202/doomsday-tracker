@@ -1,14 +1,7 @@
 name: Avengers Doomsday Dec 17 Tracker
 
 on:
-  schedule:
-    # GitHub cron as a fallback — unreliable but free backup.
-    # Use an off-beat minute (7,22,37,52) to avoid GitHub's peak-load drops.
-    - cron: "7,22,37,52 * * * *"
-  repository_dispatch:
-    # External cron services (cron-job.org, EasyCron, etc.) hit this
-    # via GitHub API to trigger runs reliably every 15 mins.
-    types: [run-tracker]
+  # Archived: automatic triggers disabled so no further runs or Discord alerts occur.
   workflow_dispatch:
 
 permissions:

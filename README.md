@@ -1,44 +1,58 @@
 # 🎟️ Doomsday Tracker
 
-> **Mission Accomplished!** 🎉  
-> **Status:** Completed / Archived — **Got FDFS tickets for the 12:00 AM show!**
+> **Status:** Archived ✅ — **Mission Accomplished (12:00 AM FDFS tickets secured!)**  
+> All scheduled runs and Discord alerts have been disabled.
 
-An automated ticket tracker built to monitor **Avengers: Doomsday** (Chennai) movie showtimes and send instant Discord alerts when First Day First Show (FDFS), morning, or new theatre listings go live.
-
----
-
-## 🎯 Outcome
-
-The tracker successfully did its job: **12:00 AM FDFS tickets were secured!**  
-Since the goal is complete, this project is now concluded and archived.
+An automated movie ticket tracker built to monitor **Avengers: Doomsday** (Chennai) showtimes and send instant Discord alerts when First Day First Show (FDFS), morning, or new theatre listings went live.
 
 ---
 
-## 🛠️ What We Built (In Simple Terms)
+## 🏗️ Architecture (For Future Reuse)
 
-Instead of manually refreshing booking apps every few minutes, this project automated the whole process:
+This project uses a **serverless, zero-cost polling architecture** powered by GitHub Actions + a JSON state file committed back to the repository:
 
-1. **Checked Multiple Ticket Sources Automatically**  
-   `tracker.py` scrapes showtime and theatre listings from:
-   - **TicketRadar** (`ticketradar.in`)
-   - **Justdial** (`justdial.com`)
-   - **District** (`district.in`)
-   - *(Plus quick-book links for BookMyShow Main, BookMyShow 3D, District, and PVR/INOX included in every alert.)*
+```
+┌──────────────────────┐
+│  GitHub Actions      │  (Previously triggered every 15 mins via cron / repository_dispatch)
+│  track.yml           │  (Now archived: manual workflow_dispatch only)
+└──────────┬───────────┘
+           │ runs
+           ▼
+┌──────────────────────┐
+│  tracker.py          │
+│  1. Load state       │◄── seen_shows.json
+│  2. Scrape sources   │───► TicketRadar, Justdial, District
+│  3. Classify slots   │───► FDFS (< 8:00 AM) | MORNING (8:00–10:30 AM) | OTHER
+│  4. Diff against     │
+│     seen_shows.json  │
+│  5. Send Discord     │───► Discord Webhook (urgent alerts + 30-min heartbeat)
+│  6. Save state       │───► seen_shows.json
+└──────────┬───────────┘
+           │
+           ▼
+┌──────────────────────┐
+│  Git Commit & Push   │  Commits updated seen_shows.json with [skip ci]
+└──────────────────────┘
+```
 
-2. **Categorized Showtimes by Priority**  
-   Every detected showtime is classified into slots:
-   - **FDFS:** Shows before 8:00 AM (including midnight 12:00 AM shows)
-   - **MORNING:** Shows between 8:00 AM and 10:30 AM
-   - **OTHER:** All remaining showtimes
+### How Each Piece Works
 
-3. **Tracked What Was Already Seen (`seen_shows.json`)**  
-   Saves previously discovered shows and theatres in `seen_shows.json` so we only get alerted on **new** listings—no duplicate spam.
+1. **Scheduler (`.github/workflows/track.yml`)**
+   - Originally triggered by both GitHub's `schedule` cron (at off-beat minutes `7,22,37,52` to avoid peak drops) and `repository_dispatch` (for external cron services like cron-job.org).
+   - Uses `concurrency` (`cancel-in-progress: true`) so overlapping runs never collide on `git push`.
+   - **Archived:** Automatic triggers are removed; only `workflow_dispatch` remains.
 
-4. **Sent Instant Discord Alerts**  
-   Whenever new shows or theatres appear, it sends a formatted Discord webhook message with direct **Tap to Book** links. It also sends a periodic heartbeat (~every 30 minutes) so we know the tracker is still alive.
+2. **Scraper & Parser (`tracker.py`)**
+   - Fetches showtime pages from multiple aggregators (**TicketRadar**, **Justdial**, **District**) using `curl_cffi` / `requests` and `BeautifulSoup`.
+   - Extracts showtimes (`TIME_PATTERN`) and theatre names (`THEATRE_SPLIT`), then classifies each showtime into `FDFS`, `MORNING`, or `OTHER`.
 
-5. **Ran Automatically on GitHub Actions (`.github/workflows/track.yml`)**  
-   A scheduled GitHub Actions workflow runs `tracker.py` on a cron schedule, commits any updates to `seen_shows.json` with `[skip ci]`, and keeps everything running 24/7 without needing a local machine.
+3. **State Persistence (`seen_shows.json`)**
+   - Acts as a lightweight database committed directly to the repo.
+   - Stores `seen` show keys, `known_theatres`, and `last_heartbeat` so every run only alerts on **newly appeared** shows/theatres.
+
+4. **Alerting (`send_discord`)**
+   - Formats urgent embeds with direct **Tap to Book** links (BookMyShow Main, BookMyShow 3D, District, PVR/INOX) and chunks long messages to stay within Discord's 4096-character embed limit.
+   - Sends a periodic heartbeat every ~30 minutes (`HEARTBEAT_INTERVAL`) to confirm the tracker is alive.
 
 ---
 
@@ -48,4 +62,4 @@ Instead of manually refreshing booking apps every few minutes, this project auto
 - `seen_shows.json` — Persisted state of seen shows, known theatres, and last heartbeat timestamp.
 - `verify.py` — Helper/verification script for checking state and parsing.
 - `requirements.txt` — Python dependencies (`curl_cffi`, `beautifulsoup4`, `requests`).
-- `.github/workflows/track.yml` — GitHub Actions workflow for automated scheduled runs.
+- `.github/workflows/track.yml` — GitHub Actions workflow (archived; automatic triggers disabled).
